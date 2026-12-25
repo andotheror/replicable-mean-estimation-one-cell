@@ -4,4 +4,4 @@ Which geometric feature determines whether independent samples lead to the same 
 
 Keywords: replicable estimation, mean estimation, isoperimetry, experimental design
 
-[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/one-cell-determines-the-cost-of-replicable-mean-estimation.html)
+[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/one-cell-determines-the-cost-of-replicable-mean-estimation.html) | [DOI](https://doi.org/10.5281/zenodo.25617285)
