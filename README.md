@@ -1,9 +1,11 @@
 # One Cell Determines the Cost of Replicable Mean Estimation
 
-[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/one-cell-determines-the-cost-of-replicable-mean-estimation.html) | [DOI](https://doi.org/10.5281/zenodo.25627448)
+[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/one-cell-determines-the-cost-of-replicable-mean-estimation.html) | [DOI](https://doi.org/10.5281/zenodo.25686985)
 
-How does the geometry of the allowed estimation error affect exact replication of a mean estimate?
+How does the shape of an allowed error region determine the cost of reproducing exactly the same high-dimensional mean estimate?
 
-A Dirichlet Cheeger constant determines the replication cost for centrally symmetric convex error bodies of inradius at most one, and a Gaussian location lower bound matches an estimator for observations with bounded covariance. Two runs use fresh data and the same random seed. For inradius r ≤ 1 and covariance bounded by the identity, the optimal sample size is Θ(1 + h(K)²/ρ² + log(1/δ)/r²), where h(K) is the Dirichlet Cheeger constant, ρ bounds disagreement and δ bounds estimation failure. The estimator couples translates of a single low-perimeter set. The paper gives explicit rates for weighted power norms and ellipsoids.
+For independent observations with covariance bounded by the identity, consider a centrally symmetric convex error body K of inradius at most one. Write h for its Dirichlet Cheeger constant and ρ for the maximum disagreement probability between runs sharing a seed. The fixed sample agreement cost scales as h²/ρ², in addition to a confidence term governed by the inradius. If the runs may stop at different times, the agreement cost falls to h²/ρ in worst-case expected samples. The analysis gives explicit rates for weighted power norms and ellipsoids.
 
-Keywords: replicability, mean estimation, experimental design, Cheeger constant
+Keywords: replicable mean estimation, Cheeger constant, convex geometry, bounded covariance, sequential estimation
+
+[First release](main_old_20261224.pdf)
